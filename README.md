@@ -1,6 +1,6 @@
 # Projet TP Git
 
-**Nom du projet : À Groupe 6**
+**Nom du projet : À Groupe X**
 
 Bienvenue dans ce petit TP Git.
 
